@@ -143,10 +143,22 @@ export const projects: Project[] = [
 
 export const experience = [
   {
+    company: 'Vima3ya',
+    role: 'AI Engineering Intern — LLM Fine-tuning & Post-Training',
+    place: 'Bangalore, India',
+    period: 'Nov 2026 — Present',
+    points: [
+      'LLM post-training platform: made the H100 LoRA and full fine-tuning pipeline delete each local checkpoint only after its MLflow upload is verified file by file; failed or unverified uploads are kept.',
+      'Video analytics platform: ported café table analytics onto person tracklets from the RF-DETR-L + NVIDIA DeepStream pipeline: table seating, staff-vs-guest classification (ResNet-18 as ONNX), waiter-wait detection, and an hourly Kubernetes CronJob on PostgreSQL + pgvector.',
+      'Validated the port by replaying recorded café evenings (41,758 real detections): 26 of 30 sittings matched and 14 of 15 waiter waits within 30 s of the original system.',
+      'CCTV recording archive: built a tool for a 16-camera DVR that uploads each day’s recordings to a private Hugging Face dataset, verifies them, frees local disk, and restores any day on demand.',
+    ],
+  },
+  {
     company: 'MPRO9',
     role: 'AI Intern — Project Development & Implementation',
     place: 'Mysore, India',
-    period: 'Jul 2026 — Oct 2026',
+    period: 'Jul 2026 — Sep 2026',
     points: [
       'Built GeoVision AI for property identification and analysis using geospatial and visual data.',
       'Developed YOLO-based object detection workflows for analysing 360-degree imagery.',
