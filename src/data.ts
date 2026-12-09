@@ -175,12 +175,12 @@ export const education = [
 ]
 
 export const skills: { label: string; items: string[] }[] = [
-  { label: 'Programming', items: ['Python', 'JavaScript', 'Java', 'C'] },
-  { label: 'Frontend', items: ['React.js', 'TypeScript', 'HTML5', 'CSS3', 'Tailwind CSS'] },
-  { label: 'Backend', items: ['FastAPI', 'Node.js', 'Express.js', 'REST APIs'] },
-  { label: 'AI / ML', items: ['RAG', 'Semantic Caching', 'LLM Routing', 'Sentence Transformers', 'TensorFlow', 'Scikit-learn', 'YOLO', 'Computer Vision', 'NLP', 'Deep Learning', 'LangChain', 'LangGraph', 'Google Gemini API'] },
-  { label: 'Databases', items: ['SQLite', 'MongoDB', 'SQL'] },
-  { label: 'Tools', items: ['Git', 'GitHub', 'Postman', 'VS Code', 'Jupyter Notebook', 'Pytest', 'OpenCV', 'Streamlit'] },
+  { label: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'SQL'] },
+  { label: 'LLMs & NLP', items: ['SFT', 'Continued Pre-training', 'LoRA / QLoRA', 'Hugging Face (Transformers, PEFT, TRL)', 'vLLM', 'LLM-as-a-judge Evaluation', 'RAG', 'Semantic Caching', 'LLM Routing', 'LangChain', 'LangGraph'] },
+  { label: 'ML & Vision', items: ['PyTorch', 'RF-DETR', 'YOLO', 'NVIDIA DeepStream', 'TensorRT', 'ONNX', 'OpenCV', 'Multi-object Tracking & Re-ID', 'TensorFlow', 'Scikit-learn'] },
+  { label: 'MLOps & Data', items: ['MLflow', 'Docker', 'Kubernetes', 'ArgoCD (GitOps)', 'GitHub Actions', 'Kafka', 'Apache Iceberg', 'DuckDB', 'Hugging Face Hub', 'Pytest'] },
+  { label: 'Web', items: ['FastAPI', 'Node.js', 'Express.js', 'React.js', 'Next.js', 'Tailwind CSS', 'REST APIs'] },
+  { label: 'Databases', items: ['PostgreSQL', 'pgvector', 'Supabase', 'SQLite', 'MongoDB'] },
   { label: 'Hardware', items: ['Insta360 X4', 'u-blox GPS'] },
 ]
 
@@ -190,7 +190,7 @@ export const certifications = [
   { title: 'Oracle Certified: AI Vector Search Certified Professional', by: 'Oracle' },
   { title: 'AI Fluency Framework and Foundations', by: 'Anthropic' },
   { title: 'AI Literacy', by: 'IBM' },
-  { title: 'AI Fundamentals with IBM SkillBuild', by: 'Cisco' },
+  { title: 'AI Fundamentals with IBM SkillsBuild', by: 'Cisco' },
   { title: 'Data Analytics Essentials', by: 'Cisco' },
   { title: 'Prompt Design in Vertex AI', by: 'Google' },
   { title: 'Generative AI Foundations', by: 'upGrad in collaboration with Microsoft' },
